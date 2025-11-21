@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi! I'm Ansen G James
 
-<!--
-**Ansen-2255/Ansen-2255** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Web Developer | MERN Learner  
+🧠 Exploring Python, PHP & Flutter  
+📍 Kerala, India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I'm passionate about building real-world web applications and improving as a developer every day.  
+Currently open to internships, projects, and collaborations.
+
+---
+
+## 🔧 Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, React  
+- **Backend:** Node.js, PHP  
+- **Databases:** MySQL, MongoDB  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+## 📌 Featured Projects
+- 🎬 **Movie Ticket Booking System** – Seat selection + show timings  
+- 🧷 **Applicant Tracking System (ATS)** – Job posting & application management  
+- 📱 **JBA Studioz App (Flutter)** – Personal archive app  
+- 📁 **Portfolio Website** – Clean UI + responsive  
+
+---
+
+## 🔗 Connect With Me
+- **Instagram:** @ansengjames  
+- **LinkedIn:** linkedin.com/in/ansen-g-james/  
+- **Email:** ansengwork@gmail.com
+
